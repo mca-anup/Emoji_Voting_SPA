@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "commonjs",          // 👈 Jest needs CommonJS
+    "moduleResolution": "node",    // 👈 Node-style resolution
+    "jsx": "react-jsx",            // 👈 enable JSX
+    "esModuleInterop": true,       // 👈 fixes import interop warnings
+    "allowJs": true,
+    "skipLibCheck": true,
+    "types": ["jest", "@testing-library/jest-dom"]
+  },
+  "include": ["src", "src/__tests__", "src/setupTests.ts"]
+}
